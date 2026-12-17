@@ -1,0 +1,13 @@
+automator-frontend-1.7.6.tar.gz axway.jfrog.io/itom-release/automator-frontend:1.7.6
+elasticsearch-4.1.9_P1.12.tar.gz axway.jfrog.io/itom-release/itops-elasticsearch:4.1.9_P1.12
+keycloak-4.1.9_P1.12.tar.gz axway.jfrog.io/itom-release/itops-keycloak:4.1.9_P1.12
+postgres-4.1.9_P1.12.tar.gz axway.jfrog.io/itom-release/itops-postgres:4.1.9_P1.12
+docmgr-5.0.1.4.1.9_P1.12.tar.gz axway.jfrog.io/itom-release/document-manager:5.0.1.4.1.9_P1.12
+itopsui-4.6.1.4.1.9_P1.12.tar.gz axway.jfrog.io/itom-release/itopsvision-ui:4.6.1.4.1.9_P1.12
+kibana-8.19.8.tar.gz docker.elastic.co/kibana/kibana:8.19.8
+keycloak-migr-4.1.8_postgres.tar.gz axway.jfrog.io/itom-release/itops-keycloak:4.1.8_postgres
+automator-widgets-4.6.1.4.1.9_P1.12.tar.gz axway.jfrog.io/itom-release/itopsvision-automator:4.6.1.4.1.9_P1.12
+automator-aggregation-4.6.1.4.1.9_P1.12.tar.gz axway.jfrog.io/itom-release/itopsvision-automator-aggregation:4.6.1.4.1.9_P1.12
+alert-service-1.3.1.4.1.9_P1.12.tar.gz axway.jfrog.io/itom-release/alert-service:1.3.1.4.1.9_P1.12
+alert-widgets-ui-1.3.1.4.1.9_P1.12.tar.gz axway.jfrog.io/itom-release/alert-widgets-ui:1.3.1.4.1.9_P1.12
+alert-configuration-ui-1.3.1.4.1.9_P1.12.tar.gz axway.jfrog.io/itom-release/alert-configuration-ui:1.3.1.4.1.9_P1.12
